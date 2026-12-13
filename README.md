@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <h1>👋 LOGAVARSHINI P</h1>
@@ -81,8 +80,13 @@ A full-stack web application for managing **visitor feedback, complaints and ser
 
 **Tech Stack:** React • JavaScript • Tailwind CSS • Node.js • Express.js • MySQL
 
+---
 
 ## 🏆 Achievements & Certifications
+
+🥈 **NPTEL – The Joy of Computing using Python**
+
+Silver Badge
 
 🥈 **NPTEL – User Interface Design**
 
